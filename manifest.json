@@ -4,6 +4,11 @@
   "version": "1.0.0",
   "cadence": "persistent",
   "source_repo": "Qing-Audio/QQ-Daddy",
+  "cn_mirror_policy": {
+    "strategy": "cn-mirror-first",
+    "pypi_note": "Python stem runtime packages should be installed into the managed venv from CN PyPI mirrors first. Only Qing-Audio-specific worker packages (worker-arm64, worker-x86_64) have no CN mirror equivalent and are published in Qing-Audio/qq-daddy-stems v1.0.0.",
+    "github_fallback": "https://github.com/Qing-Audio/qq-daddy-stems/releases/download/v1.0.0"
+  },
   "source_files": [
     "packaging/macos/universal-inputs.json",
     "packaging/stems-windows-x64-1.0.0.json.gz"
@@ -16,7 +21,8 @@
       "bytes": 77085,
       "mib": 0.07,
       "parts_16mib": 1,
-      "sha256": "fda937d18bcbae5233409e5d619cf4c99ef70f86c568031afa28efe5165a4d0b"
+      "sha256": "fda937d18bcbae5233409e5d619cf4c99ef70f86c568031afa28efe5165a4d0b",
+      "release_url": "https://github.com/Qing-Audio/qq-daddy-stems/releases/download/v1.0.0/QQ-Daddy-Stems-1.0.0-arm64-worker-7f8346b2234529ec.pkg"
     },
     {
       "id": "worker-x86_64",
@@ -25,7 +31,8 @@
       "bytes": 73783,
       "mib": 0.07,
       "parts_16mib": 1,
-      "sha256": "e896328dc5509dee281f745260cce8ffa783fddfa2f349ae53b78442cd3f80e0"
+      "sha256": "e896328dc5509dee281f745260cce8ffa783fddfa2f349ae53b78442cd3f80e0",
+      "release_url": "https://github.com/Qing-Audio/qq-daddy-stems/releases/download/v1.0.0/QQ-Daddy-Stems-1.0.0-x86_64-worker-7f8346b2234529ec.pkg"
     },
     {
       "id": "runtime-arm64",
