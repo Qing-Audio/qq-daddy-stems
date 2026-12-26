@@ -1,0 +1,17 @@
+# Large binaries & runtime archives (never commit)
+*.pkg
+*.pkgpart-*
+*.zip
+*.tgz
+*.tar.gz
+*.7z
+dist/
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+*.log

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "repo": "qq-daddy-stems",
+  "version": "1.0.0",
+  "cadence": "persistent",
+  "source_repo": "Qing-Audio/QQ-Daddy",
+  "source_files": [
+    "packaging/macos/universal-inputs.json",
+    "packaging/stems-windows-x64-1.0.0.json.gz"
+  ],
+  "components": [
+    {
+      "id": "worker-arm64",
+      "platform": "macos-arm64",
+      "filename": "QQ-Daddy-Stems-1.0.0-arm64-worker-7f8346b2234529ec.pkg",
+      "bytes": 77085,
+      "mib": 0.07,
+      "parts_16mib": 1,
+      "sha256": "fda937d18bcbae5233409e5d619cf4c99ef70f86c568031afa28efe5165a4d0b"
+    },
+    {
+      "id": "worker-x86_64",
+      "platform": "macos-x86_64",
+      "filename": "QQ-Daddy-Stems-1.0.0-x86_64-worker-7f8346b2234529ec.pkg",
+      "bytes": 73783,
+      "mib": 0.07,
+      "parts_16mib": 1,
+      "sha256": "e896328dc5509dee281f745260cce8ffa783fddfa2f349ae53b78442cd3f80e0"
+    },
+    {
+      "id": "runtime-arm64",
+      "platform": "macos-arm64",
+      "filename": "QQ-Daddy-Stems-1.0.0-arm64-runtime-c2185a7f26c8f258.pkg",
+      "bytes": 155275560,
+      "mib": 148.08,
+      "parts_16mib": 10,
+      "sha256": "1698504b056ce09da903b2de7cc538744065879efef77a7c2ad27f861e69c25f"
+    },
+    {
+      "id": "runtime-x86_64",
+      "platform": "macos-x86_64",
+      "filename": "QQ-Daddy-Stems-1.0.0-x86_64-runtime-e7431870305a6d6e.pkg",
+      "bytes": 238763317,
+      "mib": 227.7,
+      "parts_16mib": 15,
+      "sha256": "b52b74471aa2b8fd6b91391ca6854c0bf972bd31712b0fc32f04926fa770fc87"
+    },
+    {
+      "id": "engine-win-x64",
+      "platform": "windows-x64",
+      "filename": "qqd-engine-e325158cdf953e50f83e.zip",
+      "bytes": null,
+      "dl_mib": 284.37,
+      "installed_mib": 810.75,
+      "file_count": 12715,
+      "sha256": "7c05cd11d5131024df4257da18e30b424b81c56b8aecaf2067d2d71baea22a75"
+    }
+  ]
+}
